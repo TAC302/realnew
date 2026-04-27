@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeongmin Lee - Architecture & Photography</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <h1>JEONGMIN LEE</h1>
+        <nav>
+            <a href="#" id="works-link">Selected Works</a>
+            <a href="#" id="scrap-link">Scrapbook</a>
+            <a href="#" id="about-link">About</a>
+            <a href="/editor" target="_blank" title="Write New Episode (에디터 실행이 켜져 있어야 함)" style="font-weight: bold; opacity: 0.4;">+</a>
+        </nav>
+    </header>
+
+    <main class="gallery-grid" id="gallery">
+        <!-- Grid items will be injected by script.js from data.js -->
+    </main>
+
+    <!-- Detail Overlay (Episode View) -->
+    <div class="detail-overlay" id="detail-overlay">
+        <button class="close-btn" id="close-btn">Close</button>
+        <div class="detail-content" id="detail-content-area">
+            <h2 class="detail-title" id="detail-title">Title</h2>
+            <p class="detail-description" id="detail-desc">Description</p>
+            <div class="detail-images" id="detail-images">
+                <!-- Detailed high-res images will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Archive Overlay (Selected Works / Tree functionality) -->
+    <div class="detail-overlay" id="archive-overlay">
+        <button class="close-btn" id="close-archive-btn">Close</button>
+        <div class="detail-content archive-content">
+            <h2 class="detail-title">Selected Works</h2>
+            <div class="archive-toggles">
+                <span id="toggle-year" class="archive-toggle active">By Time</span>
+                <span class="archive-toggle-sep"></span>
+                <span id="toggle-concept" class="archive-toggle">By Concept</span>
+            </div>
+            <div id="archive-list" class="archive-list">
+                <!-- Data will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scrapbook Overlay (Masonry) -->
+    <div class="detail-overlay" id="scrap-overlay">
+        <button class="close-btn" id="close-scrap-btn">Close</button>
+        <div class="detail-content archive-content" style="max-width: 1200px;">
+            <h2 class="detail-title">Scrapbook</h2>
+            <p class="detail-description" style="margin-bottom: 2rem; color:#888;">Fragments of inspiration.</p>
+            <div id="scrap-grid" class="scrap-grid">
+                <!-- Scraps injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- About Overlay (Popup Modal) -->
+    <div class="detail-overlay" id="about-overlay">
+        <button class="close-btn" id="close-about-btn">Close</button>
+        <div class="detail-content about-content">
+            <h2 class="detail-title">About</h2>
+            <p class="detail-description">
+                건축적 공간과 빛, 그리고 그 경계를 기록합니다.<br>
+                건축학과에 재학 중이며, 사진을 통해 공간이 가진 구조적 침묵(structural silence)을 탐구하고 있습니다.
+                <br><br>
+                For inquiries or collaborations:<br>
+                <a href="mailto:contact@example.com" class="about-contact">contact@example.com</a><br>
+                <a href="https://instagram.com/your_id" target="_blank" class="about-contact">@instagram_id</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Data scripts load before logic script -->
+    <script src="scraps.js"></script>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
